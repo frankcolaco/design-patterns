@@ -3,7 +3,7 @@ package com.learnings.visitor.gitref.concrete;
 import com.learnings.visitor.gitref.visitor.UnitVisitor;
 
 public class Commander extends Unit {
-    public Commander(Unit[] children) {
+    public Commander(Unit... children) {
         super(children);
     }
 
