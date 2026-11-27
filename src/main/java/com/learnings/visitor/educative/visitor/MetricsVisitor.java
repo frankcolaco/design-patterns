@@ -15,5 +15,5 @@ public class MetricsVisitor implements IAirCraftVisitor {
         // logic for calculating Metrics for Boeing
     }
 
-    void printMetricsResults(){}
+    public void printMetricsResults(){}
 }
