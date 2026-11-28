@@ -1,0 +1,186 @@
+# Java Design Patterns
+
+A Java learning repository containing practical, standalone examples of object-oriented design patterns.
+
+## Overview
+
+The project currently demonstrates the **Visitor design pattern** through two implementations:
+
+- **Educative aircraft example** — visitors collect metrics for aircraft types.
+- **GitRef army hierarchy example** — visitors greet or otherwise interact with units in a hierarchical structure.
+
+The project is built with Maven and requires Java 24.
+
+## Requirements
+
+- JDK 24
+- Apache Maven
+
+## Getting started
+
+Clone the repository and compile it:
+
+```bash
+git clone https://github.com/frankcolaco/design-patterns.git
+cd design-patterns
+mvn compile
+```
+
+Run the army hierarchy example:
+
+```bash
+mvn exec:java -Dexec.mainClass=com.learnings.visitor.gitref.VisitorDemo
+``>
+
+Expected behavior includes greetings for the `Soldier`, `Sergent`, and `Commander` hierarchy. The educational aircraft example currently does not contain a static `main` entry point.
+
+## Project structure
+
+```text
+src/main/java/com/learnings/visitor/
+├── educative/
+│   ├── Client.java
+│   ├── IAirCraft.java
+│   ├── concrete/
+│   │   ├── AirForce.java
+│   │   ├── Boeing747.java
+│   │   └── F16.java
+│   └── visitor/
+│       ├── IAirCraftVisitor.java
+│       └── MetricsVisitor.java
+└── gitref/
+    ├── VisitorDemo.java
+    ├── concrete/
+    │   ├── Commander.java
+    │   ├── Sergent.java
+    │   ├── Soldier.java
+    │   └── Unit.java
+    └── visitor/
+        ├── CommanderVisitor.java
+        ├── SergentVisitor.java
+        ├── SoldierVisitor.java
+        └── UnitVisitor.java
+```
+
+## Visitor design pattern
+
+The Visitor pattern separates an operation from the object hierarchy on which it operates. This allows new operations to be introduced without modifying the existing element classes.
+
+The pattern uses **double dispatch**:
+
+1. Client code calls `element.accept(visitor)`.
+2. The element invokes the appropriate visitor method, such as `visitF16(this)` or `visit(soldier)`.
+3. The visitor receives the concrete element and performs its operation.
+
+### When to use it
+
+Use the Visitor pattern when:
+
+- The element hierarchy is relatively stable.
+- New operations are added more frequently than new element types.
+- Operations have to vary for each concrete element type.
+- Related behavior should be kept together in visitor classes.
+
+Be aware that adding a new element to the hierarchy requires updating every visitor interface and implementation.
+
+## Aircraft example
+
+This example models aircraft that can accept a visitor responsible for collecting metrics.
+
+### Main roles
+
+- `IAirCraft` — element interface declaring `accept(IAirCraftVisitor)`.
+- `F16` and `Boeing747` — concrete elements.
+- `IAirCraftVisitor` — visitor interface declaring operations for each aircraft type.
+- `MetricsVisitor` — visitor implementation that calculates or prints metrics.
+- `AirForce` — collection of aircraft, with an iterator for traversing it.
+- `Client` — sends the visitor through each aircraft.
+
+```java
+Iterator<IAirCraft> planes = airForce.getIterator();
+MetricsVisitor metricsVisitor = new MetricsVisitor();
+
+while (planes.hasNext()) {
+    planes.next().accept(metricsVisitor);
+}
+
+metricsVisitor.printMetricsResults();
+```
+
+The visitor dispatch is implemented by the concrete element:
+
+```java
+public void accept(IAirCraftVisitor visitor) {
+    visitor.visitF16(this);
+}
+```
+
+This example demonstrates the Visitor pattern, but `MetricsVisitor` and `Client.main` currently contain placeholder logic.
+
+## Army hierarchy example
+
+This example represents an army hierarchy:
+
+```text
+Commander
+├── Sergent
+│   ├── Soldier
+│   ├── Soldier
+│   └── Soldier
+└── Sergent
+    ├── Soldier
+    ├── Soldier
+    └── Soldier
+```
+
+### Main roles
+
+- `Unit` — abstract element and hierarchy traversal base class.
+- `Commander`, `Sergent`, and `Soldier` — concrete elements.
+- `UnitVisitor` — visitor interface with overloads for all element types.
+- `CommanderVisitor`, `SergentVisitor`, and `SoldierVisitor` — concrete visitors.
+- `VisitorDemo` — constructs and traverses the hierarchy.
+
+Each concrete unit accepts a visitor and forwards the visitor to its children:
+
+```java
+public void accept(UnitVisitor unitVisitor) {
+    unitVisitor.visit(this);
+    super.accept(unitVisitor);
+}
+```
+
+The hierarchy is created and visited by `VisitorDemo`:
+
+```java
+var commander = new Commander(
+    new Sergent(new Soldier(), new Soldier(), new Soldier()),
+    new Sergent(new Soldier(), new Soldier(), new Soldier())
+);
+
+commander.accept(new SoldierVisitor());
+commander.accept(new SergentVisitor());
+commander.accept(new CommanderVisitor());
+```
+
+The three acceptance calls run separate operations across the same hierarchy:
+
+- `SoldierVisitor` greets soldiers.
+- `SergentVisitor` greets sergeants.
+- `CommanderVisitor` greets commanders.
+
+## Maven configuration
+
+The project is configured in `pom.xml`:
+
+```xml
+<groupId>com.learnings</groupId>
+<artifactId>design-patterns</artifactId>
+<version>1.0-SNAPSHOT</version>
+```
+
+It also configures source and target Java compatibility to Java 24.
+
+## License
+
+No license is currently included. Add a license before treating this repository as licensed for reuse or distribution.
