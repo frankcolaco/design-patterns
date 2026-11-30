@@ -7,7 +7,7 @@ A Java learning project with examples of object-oriented design patterns. Browse
 | Pattern | Example | Documentation |
 |---|---|---|
 | [Observer](docs/patterns/observer/README.md) | Weather and air-traffic-control examples | [Observer pattern guide](docs/patterns/observer/README.md) |
-| [Visitor](docs/patterns/visitor/README.md) | Aircraft and army-unit examples | [Visitor pattern guide](docs/patterns/visitor/README.md) |
+| [Visitor](docs/patterns/visitor/README.md) | Aircraft metrics, army units, and product tax calculation | [Visitor pattern guide](docs/patterns/visitor/README.md) |
 
 ## Requirements
 
@@ -20,7 +20,7 @@ A Java learning project with examples of object-oriented design patterns. Browse
 mvn compile
 ```
 
-Run the army hierarchy example after compiling:
+Run the Visitor examples after compiling:
 
 ```bash
 java -cp target/classes com.learnings.visitor.gitref.VisitorDemo
