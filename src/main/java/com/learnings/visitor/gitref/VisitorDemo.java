@@ -1,11 +1,10 @@
 package com.learnings.visitor.gitref;
 
-import com.learnings.visitor.gitref.concrete.Commander;
-import com.learnings.visitor.gitref.concrete.Sergent;
-import com.learnings.visitor.gitref.concrete.Soldier;
+import com.learnings.visitor.gitref.concrete.*;
 import com.learnings.visitor.gitref.visitor.CommanderVisitor;
 import com.learnings.visitor.gitref.visitor.SergentVisitor;
 import com.learnings.visitor.gitref.visitor.SoldierVisitor;
+import com.learnings.visitor.gitref.visitor.TaxVisitor;
 
 public class VisitorDemo {
 
@@ -18,5 +17,16 @@ public class VisitorDemo {
         commander.accept(new SoldierVisitor());
         commander.accept(new SergentVisitor());
         commander.accept(new CommanderVisitor());
+
+        System.out.println("---- Running Another example with Visitor ----");
+
+        TaxVisitor taxVisitor = new TaxVisitor();
+        Necessity necessity = new Necessity(98.5);
+        Liquor liquor = new Liquor(1500);
+        Tobacco tobacco = new Tobacco(150);
+
+        System.out.println(necessity.accept(taxVisitor));
+        System.out.println(liquor.accept(taxVisitor));
+        System.out.println(tobacco.accept(taxVisitor));
     }
 }
