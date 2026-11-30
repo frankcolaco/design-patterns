@@ -1,6 +1,6 @@
-package com.learnings.observer.gitref.subjects;
+package com.learnings.observer.example.subjects;
 
-import com.learnings.observer.gitref.WeatherType;
+import com.learnings.observer.example.WeatherType;
 
 import java.util.ArrayList;
 import java.util.List;

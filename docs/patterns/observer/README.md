@@ -33,7 +33,7 @@ The `educative` example is intended to illustrate the choice, but it does not cu
 
 ### Weather observers
 
-Source: `src/main/java/com/learnings/observer/gitref/`
+Source: `example`
 
 - `subjects/Weather` owns the current `WeatherType`, manages subscriptions, advances the weather, and notifies observers.
 - `subjects/WeatherObserver` defines `update(WeatherType)`.

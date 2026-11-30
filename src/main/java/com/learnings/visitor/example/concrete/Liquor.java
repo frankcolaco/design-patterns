@@ -1,6 +1,6 @@
-package com.learnings.visitor.gitref.concrete;
+package com.learnings.visitor.example.concrete;
 
-import com.learnings.visitor.gitref.visitor.Visitable;
+import com.learnings.visitor.example.visitor.Visitable;
 import lombok.Getter;
 
 @Getter

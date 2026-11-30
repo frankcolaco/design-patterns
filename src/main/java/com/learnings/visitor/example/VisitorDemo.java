@@ -1,10 +1,10 @@
-package com.learnings.visitor.gitref;
+package com.learnings.visitor.example;
 
-import com.learnings.visitor.gitref.concrete.*;
-import com.learnings.visitor.gitref.visitor.CommanderVisitor;
-import com.learnings.visitor.gitref.visitor.SergentVisitor;
-import com.learnings.visitor.gitref.visitor.SoldierVisitor;
-import com.learnings.visitor.gitref.visitor.TaxVisitor;
+import com.learnings.visitor.example.concrete.*;
+import com.learnings.visitor.example.visitor.CommanderVisitor;
+import com.learnings.visitor.example.visitor.SergentVisitor;
+import com.learnings.visitor.example.visitor.SoldierVisitor;
+import com.learnings.visitor.example.visitor.TaxVisitor;
 
 public class VisitorDemo {
 

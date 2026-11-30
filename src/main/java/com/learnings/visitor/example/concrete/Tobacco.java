@@ -1,14 +1,14 @@
-package com.learnings.visitor.gitref.concrete;
+package com.learnings.visitor.example.concrete;
 
-import com.learnings.visitor.gitref.visitor.Visitable;
+import com.learnings.visitor.example.visitor.Visitable;
 import lombok.Getter;
 
 @Getter
-public class Necessity implements Visitor{
+public class Tobacco implements Visitor{
 
     private double price;
 
-    public Necessity(double price){
+    public Tobacco(double price){
         this.price=price;
     }
 

@@ -1,8 +1,8 @@
-package com.learnings.visitor.gitref.visitor;
+package com.learnings.visitor.example.visitor;
 
-import com.learnings.visitor.gitref.concrete.Commander;
-import com.learnings.visitor.gitref.concrete.Sergent;
-import com.learnings.visitor.gitref.concrete.Soldier;
+import com.learnings.visitor.example.concrete.Commander;
+import com.learnings.visitor.example.concrete.Sergent;
+import com.learnings.visitor.example.concrete.Soldier;
 
 public class SoldierVisitor implements UnitVisitor{
     @Override

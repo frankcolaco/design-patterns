@@ -1,10 +1,9 @@
-package com.learnings.visitor.gitref.concrete;
+package com.learnings.visitor.example.concrete;
 
-import com.learnings.visitor.gitref.visitor.UnitVisitor;
+import com.learnings.visitor.example.visitor.UnitVisitor;
 
-public class Soldier extends Unit {
-
-    public Soldier(Unit... children) {
+public class Sergent extends Unit {
+    public Sergent(Unit... children) {
         super(children);
     }
 
@@ -16,6 +15,6 @@ public class Soldier extends Unit {
 
     @Override
     public String toString() {
-        return "Soldier";
+        return "Sergent";
     }
 }

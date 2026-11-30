@@ -1,7 +1,7 @@
-package com.learnings.observer.gitref.observers;
+package com.learnings.observer.example.observers;
 
-import com.learnings.observer.gitref.WeatherType;
-import com.learnings.observer.gitref.subjects.WeatherObserver;
+import com.learnings.observer.example.WeatherType;
+import com.learnings.observer.example.subjects.WeatherObserver;
 
 public class Hobbits implements WeatherObserver {
     @Override

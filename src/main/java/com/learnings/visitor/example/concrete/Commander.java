@@ -1,6 +1,6 @@
-package com.learnings.visitor.gitref.concrete;
+package com.learnings.visitor.example.concrete;
 
-import com.learnings.visitor.gitref.visitor.UnitVisitor;
+import com.learnings.visitor.example.visitor.UnitVisitor;
 
 public class Commander extends Unit {
     public Commander(Unit... children) {

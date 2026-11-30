@@ -1,4 +1,4 @@
-package com.learnings.observer.gitref;
+package com.learnings.observer.example;
 
 import lombok.Getter;
 

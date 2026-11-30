@@ -1,6 +1,6 @@
-package com.learnings.visitor.gitref.concrete;
+package com.learnings.visitor.example.concrete;
 
-import com.learnings.visitor.gitref.visitor.UnitVisitor;
+import com.learnings.visitor.example.visitor.UnitVisitor;
 
 import java.util.Arrays;
 

@@ -1,8 +1,8 @@
 package com.learnings.observer;
 
-import com.learnings.observer.gitref.observers.Hobbits;
-import com.learnings.observer.gitref.observers.Orcs;
-import com.learnings.observer.gitref.subjects.Weather;
+import com.learnings.observer.example.observers.Hobbits;
+import com.learnings.observer.example.observers.Orcs;
+import com.learnings.observer.example.subjects.Weather;
 
 public class ObserverDemo {
 

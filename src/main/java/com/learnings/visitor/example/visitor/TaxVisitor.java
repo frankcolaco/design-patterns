@@ -1,8 +1,8 @@
-package com.learnings.visitor.gitref.visitor;
+package com.learnings.visitor.example.visitor;
 
-import com.learnings.visitor.gitref.concrete.Liquor;
-import com.learnings.visitor.gitref.concrete.Necessity;
-import com.learnings.visitor.gitref.concrete.Tobacco;
+import com.learnings.visitor.example.concrete.Liquor;
+import com.learnings.visitor.example.concrete.Necessity;
+import com.learnings.visitor.example.concrete.Tobacco;
 
 import java.text.DecimalFormat;
 
