@@ -23,7 +23,7 @@ mvn compile
 Run the Visitor examples after compiling:
 
 ```bash
-java -cp target/classes com.learnings.visitor.gitref.VisitorDemo
+java -cp target/classes com.learnings.visitor.example.VisitorDemo
 ```
 
 Run the observer examples after compiling:
