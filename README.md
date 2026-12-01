@@ -6,6 +6,8 @@ A Java learning project with examples of object-oriented design patterns. Browse
 
 | Pattern | Example | Documentation |
 |---|---|---|
+| [Decorator](docs/patterns/decorator/README.md) | Aircraft weight modifiers and clubbed troll | [Decorator pattern guide](docs/patterns/decorator/README.md) |
+| [Proxy](docs/patterns/proxy/README.md) | Wizard-tower access control and remote-drone proxy | [Proxy pattern guide](docs/patterns/proxy/README.md) |
 | [Observer](docs/patterns/observer/README.md) | Weather, stock-price, and air-traffic-control examples | [Observer pattern guide](docs/patterns/observer/README.md) |
 | [Visitor](docs/patterns/visitor/README.md) | Aircraft metrics, army units, and product tax calculation | [Visitor pattern guide](docs/patterns/visitor/README.md) |
 | [Iterator](docs/patterns/iterator/README.md) | Treasure-chest filtering and mixed air-force collections | [Iterator pattern guide](docs/patterns/iterator/README.md) |
@@ -19,6 +21,18 @@ A Java learning project with examples of object-oriented design patterns. Browse
 
 ```bash
 mvn compile
+```
+
+Run the Decorator examples after compiling:
+
+```bash
+java -cp target/classes com.learnings.decorator.DecoratorDemo
+```
+
+Run the Proxy examples after compiling:
+
+```bash
+java -cp target/classes com.learnings.proxy.ProxyDemo
 ```
 
 Run the Visitor examples after compiling:
