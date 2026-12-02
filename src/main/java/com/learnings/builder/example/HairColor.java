@@ -1,0 +1,15 @@
+package com.learnings.builder.example;
+
+public enum HairColor {
+
+    WHITE,
+    BLOND,
+    RED,
+    BROWN,
+    BLACK;
+
+    @Override
+    public String toString() {
+        return name().toLowerCase();
+    }
+}
