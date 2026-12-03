@@ -7,6 +7,7 @@ A Java learning project with examples of object-oriented design patterns. Browse
 | Pattern | Example | Documentation |
 |---|---|---|
 | [Builder](docs/patterns/builder/README.md) | Fluent Hero construction and aircraft construction | [Builder pattern guide](docs/patterns/builder/README.md) |
+| [Singleton](docs/patterns/singleton/README.md) | Shared Air Force One instances and multiple initialization strategies | [Singleton pattern guide](docs/patterns/singleton/README.md) |
 | [Decorator](docs/patterns/decorator/README.md) | Aircraft weight modifiers and clubbed troll | [Decorator pattern guide](docs/patterns/decorator/README.md) |
 | [Proxy](docs/patterns/proxy/README.md) | Wizard-tower access control and remote-drone proxy | [Proxy pattern guide](docs/patterns/proxy/README.md) |
 | [Observer](docs/patterns/observer/README.md) | Weather, stock-price, and air-traffic-control examples | [Observer pattern guide](docs/patterns/observer/README.md) |
@@ -28,6 +29,12 @@ Run the Builder examples after compiling:
 
 ```bash
 java -cp target/classes com.learnings.builder.BuilderDemo
+```
+
+Run the Singleton example after compiling:
+
+```bash
+java -cp target/classes com.learnings.singleton.SingletonDemo
 ```
 
 Run the Decorator examples after compiling:
