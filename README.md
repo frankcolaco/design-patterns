@@ -13,6 +13,7 @@ A Java learning project with examples of object-oriented design patterns. Browse
 | [Observer](docs/patterns/observer/README.md) | Weather, stock-price, and air-traffic-control examples | [Observer pattern guide](docs/patterns/observer/README.md) |
 | [Visitor](docs/patterns/visitor/README.md) | Aircraft metrics, army units, and product tax calculation | [Visitor pattern guide](docs/patterns/visitor/README.md) |
 | [Iterator](docs/patterns/iterator/README.md) | Treasure-chest filtering and mixed air-force collections | [Iterator pattern guide](docs/patterns/iterator/README.md) |
+| [Prototype](docs/patterns/prototype/README.md) | Aircraft cloning and Elf/Orc hero prototypes | [Prototype pattern guide](docs/patterns/prototype/README.md) |
 
 ## Requirements
 
@@ -72,6 +73,17 @@ The Iterator examples cover two traversal scenarios:
 
 - A treasure chest can return an iterator filtered by item type (`ANY`, `WEAPON`, `RING`, or `POTION`).
 - An air-force collection can return separate iterators for all aircraft or for jets only.
+
+Run the Prototype examples after compiling:
+
+```bash
+java -cp target/classes com.learnings.prototype.PrototypeDemo
+```
+
+The Prototype examples cover two cloning scenarios:
+
+- An F16 prototype is cloned and configured with an F16A engine.
+- Elf and Orc hero prototypes are copied to create mages, warlords, and beasts.
 
 ## Project layout
 
