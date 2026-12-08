@@ -14,6 +14,7 @@ A Java learning project with examples of object-oriented design patterns. Browse
 | [Visitor](docs/patterns/visitor/README.md) | Aircraft metrics, army units, and product tax calculation | [Visitor pattern guide](docs/patterns/visitor/README.md) |
 | [Iterator](docs/patterns/iterator/README.md) | Treasure-chest filtering and mixed air-force collections | [Iterator pattern guide](docs/patterns/iterator/README.md) |
 | [Prototype](docs/patterns/prototype/README.md) | Aircraft cloning and Elf/Orc hero prototypes | [Prototype pattern guide](docs/patterns/prototype/README.md) |
+| [Factory Method](docs/patterns/factory_method/README.md) | F16 variants and Elf/Orc weapon manufacturing | [Factory Method pattern guide](docs/patterns/factory_method/README.md) |
 
 ## Requirements
 
@@ -84,6 +85,18 @@ The Prototype examples cover two cloning scenarios:
 
 - An F16 prototype is cloned and configured with an F16A engine.
 - Elf and Orc hero prototypes are copied to create mages, warlords, and beasts.
+
+Run the Factory Method examples after compiling:
+
+```bash
+java -cp target/classes com.learnings.factory_method.FactoryDemo
+```
+
+The Factory Method examples cover three creation approaches:
+
+- A simple factory creates F16A or F16B variants from a variant string.
+- Subclasses of `F16Aircraft` override `makeF16()` to install variant-specific engines.
+- Orc and Elf blacksmith implementations manufacture their own weapon variants.
 
 ## Project layout
 
