@@ -15,6 +15,7 @@ A Java learning project with examples of object-oriented design patterns. Browse
 | [Iterator](docs/patterns/iterator/README.md) | Treasure-chest filtering and mixed air-force collections | [Iterator pattern guide](docs/patterns/iterator/README.md) |
 | [Prototype](docs/patterns/prototype/README.md) | Aircraft cloning and Elf/Orc hero prototypes | [Prototype pattern guide](docs/patterns/prototype/README.md) |
 | [Factory Method](docs/patterns/factory_method/README.md) | F16 variants and Elf/Orc weapon manufacturing | [Factory Method pattern guide](docs/patterns/factory_method/README.md) |
+| [Abstract Factory](docs/patterns/abstract_factory/README.md) | Coordinated F16/Boeing aircraft parts and Elf/Orc kingdoms | [Abstract Factory pattern guide](docs/patterns/abstract_factory/README.md) |
 
 ## Requirements
 
@@ -97,6 +98,17 @@ The Factory Method examples cover three creation approaches:
 - A simple factory creates F16A or F16B variants from a variant string.
 - Subclasses of `F16Aircraft` override `makeF16()` to install variant-specific engines.
 - Orc and Elf blacksmith implementations manufacture their own weapon variants.
+
+Run the Abstract Factory examples after compiling:
+
+```bash
+java -cp target/classes com.learnings.abstract_factory.AbstractFactoryDemo
+```
+
+The Abstract Factory examples demonstrate:
+
+- F16 and Boeing factories that create coordinated engine, cockpit, and wing families.
+- Elf and Orc factories that create coordinated king, castle, and army families.
 
 ## Project layout
 
