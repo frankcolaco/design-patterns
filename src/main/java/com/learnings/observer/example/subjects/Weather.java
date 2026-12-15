@@ -1,6 +1,7 @@
 package com.learnings.observer.example.subjects;
 
 import com.learnings.observer.example.WeatherType;
+import com.learnings.observer.example.observers.WeatherObserver;
 
 import java.util.ArrayList;
 import java.util.List;

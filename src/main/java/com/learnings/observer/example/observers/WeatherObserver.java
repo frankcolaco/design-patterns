@@ -1,4 +1,4 @@
-package com.learnings.observer.example.subjects;
+package com.learnings.observer.example.observers;
 
 import com.learnings.observer.example.WeatherType;
 
