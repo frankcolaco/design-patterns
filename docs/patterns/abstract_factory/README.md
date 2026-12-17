@@ -2,12 +2,22 @@
 
 [← Back to the design patterns index](../../../README.md)
 
-The **Abstract Factory** pattern provides an interface for creating a family of related or dependent objects without specifying their concrete classes. It is useful when objects must be selected as a consistent family: for example, all parts of an F16 or every component of an Elf kingdom.
+## 1. In one sentence
 
-This repository contains two implementations:
+Abstract Factory creates families of related objects through a shared factory interface, without exposing their concrete classes.
 
-- Aircraft factories that create compatible engine, cockpit, and wing products.
-- Kingdom factories that create coordinated Elf or Orc king, castle, and army products.
+## 2. Real-world examples
+
+- A UI toolkit can provide a matching family of buttons, menus, and dialogs for a particular operating system.
+- A vehicle factory can produce compatible engine, chassis, and interior components for one vehicle model.
+
+## 3. Wikipedia definition
+
+Wikipedia describes Abstract Factory as an interface for creating related or dependent object families without specifying their concrete classes: [Abstract factory pattern](https://en.wikipedia.org/wiki/Abstract_factory_pattern).
+
+## 4. How it is implemented in this repository
+
+Two examples create consistent product families: aircraft factories build engines, cockpits, and wings; kingdom factories build Elf or Orc kings, castles, and armies. The following sections explain the classes, factory roles, and how to run each example.
 
 ## Aircraft family example
 

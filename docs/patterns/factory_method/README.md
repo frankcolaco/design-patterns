@@ -2,13 +2,22 @@
 
 [← Back to the design patterns index](../../../README.md)
 
-The **Factory Method** pattern defines an interface for creating objects while allowing subclasses or implementations to decide which concrete product to return. It delegates object creation behind a stable abstraction and keeps client code independent of concrete classes.
+## 1. In one sentence
 
-This repository contains three related examples:
+Factory Method lets a creator defer the choice of which concrete product to create to a specialized implementation.
 
-- A simple factory that selects F16 variants from a string.
-- A subclass-based aircraft factory method that configures variant-specific engines.
-- Elf and Orc blacksmith implementations that manufacture different weapon records.
+## 2. Real-world examples
+
+- A document application can let format-specific subclasses create the appropriate document type while sharing the open-and-edit workflow.
+- A notification service can delegate creation of email, SMS, or push notifications to specialized creators.
+
+## 3. Wikipedia definition
+
+Wikipedia describes Factory Method as defining an interface for creating an object while allowing subclasses to choose the class to instantiate: [Factory method pattern](https://en.wikipedia.org/wiki/Factory_method_pattern).
+
+## 4. How it is implemented in this repository
+
+The aircraft subclasses override `makeF16()` to configure different variants, and Elf and Orc blacksmiths implement a shared weapon-manufacturing interface. A separate simple factory selects F16 variants from a string; the sections below distinguish these examples and show how to run them.
 
 ## Simple F16 factory
 

@@ -2,9 +2,22 @@
 
 [← Back to the design patterns index](../../../README.md)
 
-The **Observer** pattern defines a one-to-many relationship between a subject (publisher or observable) and its observers (subscribers). Observers register with the subject; when the subject changes state, it notifies the registered observers and each observer reacts to the update.
+## 1. In one sentence
 
-An observer can also unsubscribe so that it no longer receives notifications.
+Observer lets a subject notify its registered observers whenever its state changes.
+
+## 2. Real-world examples
+
+- News subscribers receive a notification whenever a publisher releases a new article.
+- A stock-price dashboard updates its displays when the price feed reports new values.
+
+## 3. Wikipedia definition
+
+Wikipedia describes Observer as a one-to-many dependency in which a state change in one object causes its dependents to be notified and updated: [Observer pattern](https://en.wikipedia.org/wiki/Observer_pattern).
+
+## 4. How it is implemented in this repository
+
+Weather and stock subjects notify registered observers, while an aircraft/air-traffic-control example illustrates another subject-observer arrangement. The sections below explain push and pull notification styles, identify the implementation caveats, and show how to run the examples.
 
 ## Refactored package structure
 

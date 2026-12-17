@@ -2,9 +2,23 @@
 
 [← Back to the design patterns index](../../../README.md)
 
-The **Proxy** pattern provides a substitute or placeholder for another object. A proxy implements the same interface as the real subject so clients can use it through the same API, while controlling access, deferring work, or adding behavior.
+## 1. In one sentence
 
-Common proxy responsibilities include access control, lazy initialization, caching, logging, remote-service communication, and reference counting.
+Proxy provides a stand-in for another object, controlling or enhancing access while preserving the interface clients use.
+
+## 2. Real-world examples
+
+- A reverse proxy receives web requests and forwards them to an appropriate backend service.
+- A virtual proxy can delay loading a large image until it is needed.
+- An access-control proxy can check permissions before forwarding a request to a protected resource.
+
+## 3. Wikipedia definition
+
+Wikipedia describes Proxy as a structural pattern that provides a substitute or placeholder for another object to control access to it: [Proxy pattern](https://en.wikipedia.org/wiki/Proxy_pattern).
+
+## 4. How it is implemented in this repository
+
+`WizardTowerProxy` limits access before forwarding requests to `IvoryTower`; the drone classes provide an illustrative proxy example. The sections below identify these roles and explain how to run the access-control demo.
 
 ## Examples in this repository
 

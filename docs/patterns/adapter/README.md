@@ -2,21 +2,23 @@
 
 [← Back to the design patterns index](../../../README.md)
 
+## 1. In one sentence
+
 An Adapter lets a client use an existing class through a different interface, translating calls into operations that the adapted object understands.
 
-## Real-world examples
+## 2. Real-world examples
 
 - A travel plug adapter lets a device use a different wall-socket shape without changing the device or the socket.
 - A card reader exposes one media interface while adapting to several underlying card formats.
 - A software payment adapter translates a common checkout interface into the API required by a specific payment provider.
 
-## Wikipedia definition
+## 3. Wikipedia definition
 
 > In software engineering, the adapter pattern is a software design pattern that allows the interface of an existing class to be used as another interface. It is often used to make existing classes work with others without modifying their source code.
 
 Source: [Adapter pattern — Wikipedia](https://en.wikipedia.org/wiki/Adapter_pattern)
 
-## How it is implemented in this repository
+## 4. How it is implemented in this repository
 
 The repository contains two object adapters. Both wrap an existing object and expose an interface already known by the client.
 

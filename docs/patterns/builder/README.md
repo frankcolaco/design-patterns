@@ -2,12 +2,22 @@
 
 [← Back to the design patterns index](../../../README.md)
 
-The **Builder** pattern separates the construction of a complex object from its representation. It creates a valid object step by step and keeps long constructor argument lists under control.
+## 1. In one sentence
 
-This repository contains two common Builder-style examples:
+Builder assembles a complex object step by step while keeping construction separate from the finished object's representation.
 
-- A fluent builder for creating configurable `Hero` objects.
-- A Director and builder hierarchy for constructing different aircraft types.
+## 2. Real-world examples
+
+- A meal-ordering system can build a customized meal from optional sides, drinks, and substitutions.
+- A report generator can use the same construction steps to produce HTML, PDF, or plain-text reports.
+
+## 3. Wikipedia definition
+
+Wikipedia describes Builder as a creational pattern that separates the construction of a complex object from its representation: [Builder pattern](https://en.wikipedia.org/wiki/Builder_pattern).
+
+## 4. How it is implemented in this repository
+
+The Hero example uses a fluent builder for optional configuration. The aircraft example uses concrete builders and a Director to construct different aircraft in an ordered set of steps. The sections below describe both implementations and how to run them.
 
 ## Hero example
 

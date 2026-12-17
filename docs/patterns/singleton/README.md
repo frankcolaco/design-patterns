@@ -2,9 +2,22 @@
 
 [← Back to the design patterns index](../../../README.md)
 
-The **Singleton** pattern ensures that a class has only one instance and provides a global point of access to that instance.
+## 1. In one sentence
 
-It is useful when coordinating one shared resource, such as an application service or a system-level component, but it must be used carefully because global mutable state can make code harder to test and maintain.
+Singleton restricts a class to one instance and provides a shared way to access it.
+
+## 2. Real-world examples
+
+- An application can share one configuration registry so components read the same settings.
+- A logging service may be shared to coordinate output, although dependency injection is often easier to test.
+
+## 3. Wikipedia definition
+
+Wikipedia describes Singleton as ensuring that a class has only one instance while providing a global access point to it: [Singleton pattern](https://en.wikipedia.org/wiki/Singleton_pattern).
+
+## 4. How it is implemented in this repository
+
+The examples compare eager and lazy initialization, synchronized access, double-checked locking, holder classes, and enum-based singletons. The sections below explain these implementations, their trade-offs, and how to run the demo.
 
 ## Examples in this repository
 

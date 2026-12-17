@@ -2,12 +2,22 @@
 
 [← Back to the design patterns index](../../../README.md)
 
-The **Prototype** pattern creates new objects by copying an existing instance instead of constructing each object from scratch. It is useful when cloning an existing object is simpler or cheaper than building an equivalent one from constructor arguments.
+## 1. In one sentence
 
-This repository contains two Prototype-style examples:
+Prototype creates new objects by copying a configured exemplar instead of building each one from scratch.
 
-- Cloning an F16 aircraft prototype and changing its engine.
-- Copying Elf and Orc hero prototypes through a shared factory abstraction.
+## 2. Real-world examples
+
+- A graphics editor can duplicate a configured shape, preserving its color, dimensions, and other settings.
+- A game can copy a preconfigured enemy or character template and then customize the copy.
+
+## 3. Wikipedia definition
+
+Wikipedia describes Prototype as specifying the kinds of objects to create using a prototypical instance, then creating new objects by copying that prototype: [Prototype pattern](https://en.wikipedia.org/wiki/Prototype_pattern).
+
+## 4. How it is implemented in this repository
+
+The aircraft example clones an F16 and changes its engine; the hero example copies configured Elf or Orc role prototypes through `HeroFactoryImpl`. The sections below explain both approaches and how to run them.
 
 ## Aircraft example
 

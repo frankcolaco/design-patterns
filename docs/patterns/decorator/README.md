@@ -2,9 +2,22 @@
 
 [← Back to the design patterns index](../../../README.md)
 
-The **Decorator** pattern attaches additional behavior to an object dynamically while preserving the object's interface. Decorators wrap another object with the same abstraction, add responsibilities through their own methods or method parameters, and can be combined in layers.
+## 1. In one sentence
 
-This differs from inheritance: behavior can be composed at runtime, and decorators can be added or removed without changing the concrete object's class.
+Decorator adds behavior to an individual object by wrapping it with another object that preserves the same interface.
+
+## 2. Real-world examples
+
+- A coffee order can be wrapped with add-ons such as milk or flavoring, each adding to the order without creating a class for every combination.
+- A data stream can be wrapped with compression or encryption while remaining usable through the same stream interface.
+
+## 3. Wikipedia definition
+
+Wikipedia describes Decorator as a pattern that attaches additional responsibilities to an object dynamically while keeping its interface unchanged: [Decorator pattern](https://en.wikipedia.org/wiki/Decorator_pattern).
+
+## 4. How it is implemented in this repository
+
+Both examples wrap an object that implements the same interface: `ClubbedTroll` decorates a `Troll`, while `LuxuryFittings` and `BulletProof` decorate an aircraft and add weight. The sections below explain the examples and how to run them.
 
 ## Examples in this repository
 

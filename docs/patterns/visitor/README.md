@@ -2,7 +2,22 @@
 
 [← Back to the design patterns index](../../../README.md)
 
-The **Visitor** pattern separates operations from the object structures on which they operate. Elements expose an `accept(visitor)` method, and concrete visitors implement behavior for each element type. This lets you add operations without putting every operation into the element classes.
+## 1. In one sentence
+
+Visitor adds operations over a set of element types by moving type-specific behavior into visitor objects.
+
+## 2. Real-world examples
+
+- A compiler can run separate visitors over a syntax tree to type-check, format, or generate code.
+- A shopping cart can apply separate visitors to calculate taxes, discounts, or shipping for different product types.
+
+## 3. Wikipedia definition
+
+Wikipedia describes Visitor as representing an operation on elements of an object structure, allowing new operations without changing the element classes: [Visitor pattern](https://en.wikipedia.org/wiki/Visitor_pattern).
+
+## 4. How it is implemented in this repository
+
+The repository demonstrates aircraft metrics, visitors over an army-unit hierarchy, and tax calculations for product types. Elements dispatch through `accept(visitor)` to type-specific visitor methods; the sections below explain the examples, dispatch behavior, and how to run them.
 
 ## Why use it?
 
@@ -48,7 +63,7 @@ The metrics methods are currently placeholders, so this sample illustrates the p
 
 ### Army unit hierarchy
 
-Source: `src/main/java/com/learnings/visitor/gitref/concrete/` and `src/main/java/com/learnings/visitor/gitref/visitor/`
+Source: `src/main/java/com/learnings/visitor/example/concrete/` and `src/main/java/com/learnings/visitor/example/visitor/`
 
 `Commander`, `Sergent`, and `Soldier` extend `Unit`, which stores child units and traverses them. Each concrete unit dispatches to its matching overload in `UnitVisitor`, then delegates traversal through its children.
 
@@ -64,7 +79,7 @@ Each visitor can focus on its own unit type while the hierarchy handles traversa
 
 ### Tax calculation for products
 
-The same `gitref` package also demonstrates applying a different operation to unrelated concrete elements. `Necessity`, `Liquor`, and `Tobacco` each store a price and implement `accept(Visitable)`. Their `accept` methods call the corresponding overloaded method on the visitor, passing themselves. `TaxVisitor` implements those overloads and calculates the tax-inclusive price:
+The same `example` package also demonstrates applying a different operation to unrelated concrete elements. `Necessity`, `Liquor`, and `Tobacco` each store a price and implement `accept(Visitable)`. Their `accept` methods call the corresponding overloaded method on the visitor, passing themselves. `TaxVisitor` implements those overloads and calculates the tax-inclusive price:
 
 - Necessities: 0% tax.
 - Liquor: 35% tax.
@@ -93,7 +108,7 @@ Requirements: JDK 24 and Maven.
 
 ```bash
 mvn compile
-java -cp target/classes com.learnings.visitor.gitref.VisitorDemo
+java -cp target/classes com.learnings.visitor.example.VisitorDemo
 ```
 
 `VisitorDemo` runs both the army hierarchy and tax calculation examples. The aircraft metrics example is driven by `Client` and currently has no standalone `main` method.
