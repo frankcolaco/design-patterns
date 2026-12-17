@@ -6,6 +6,7 @@ A Java learning project with examples of object-oriented design patterns. Browse
 
 | Pattern | Example | Documentation |
 |---|---|---|
+| [Adapter](docs/patterns/adapter/README.md) | Hot-air-balloon to aircraft and fishing-boat to rowing-boat adapters | [Adapter pattern guide](docs/patterns/adapter/README.md) |
 | [Builder](docs/patterns/builder/README.md) | Fluent Hero construction and aircraft construction | [Builder pattern guide](docs/patterns/builder/README.md) |
 | [Singleton](docs/patterns/singleton/README.md) | Shared Air Force One instances and multiple initialization strategies | [Singleton pattern guide](docs/patterns/singleton/README.md) |
 | [Decorator](docs/patterns/decorator/README.md) | Aircraft weight modifiers and clubbed troll | [Decorator pattern guide](docs/patterns/decorator/README.md) |
@@ -26,6 +27,12 @@ A Java learning project with examples of object-oriented design patterns. Browse
 
 ```bash
 mvn compile
+```
+
+Run the Adapter examples after compiling:
+
+```bash
+java -cp target/classes com.learnings.adapter.AdapterDemo
 ```
 
 Run the Builder examples after compiling:
@@ -114,8 +121,9 @@ The Abstract Factory examples demonstrate:
 
 ```text
 docs/patterns/       Pattern-specific guides
+docs/skills          Documentation-writing instructions
 src/main/java/       Java examples
 pom.xml              Maven build configuration
 ```
 
-New pattern examples should get a guide under `docs/patterns/<pattern-name>/README.md` and an entry in the table above.
+New pattern examples should get a guide under `docs/patterns/<pattern-name>/README.md` and an entry in the table above. Pattern guides should explain the pattern briefly, give real-world examples, include its standard Wikipedia description, and connect the concepts to the code in this repository.
