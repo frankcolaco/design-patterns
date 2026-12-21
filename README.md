@@ -7,6 +7,7 @@ A Java learning project with examples of object-oriented design patterns. Browse
 | Pattern | Example | Documentation |
 |---|---|---|
 | [Adapter](docs/patterns/adapter/README.md) | Hot-air-balloon to aircraft and fishing-boat to rowing-boat adapters | [Adapter pattern guide](docs/patterns/adapter/README.md) |
+| [Bridge](docs/patterns/bridge/README.md) | Car models with regional implementations and weapons with enchantments | [Bridge pattern guide](docs/patterns/bridge/README.md) |
 | [Builder](docs/patterns/builder/README.md) | Fluent Hero construction and aircraft construction | [Builder pattern guide](docs/patterns/builder/README.md) |
 | [Singleton](docs/patterns/singleton/README.md) | Shared Air Force One instances and multiple initialization strategies | [Singleton pattern guide](docs/patterns/singleton/README.md) |
 | [Decorator](docs/patterns/decorator/README.md) | Aircraft weight modifiers and clubbed troll | [Decorator pattern guide](docs/patterns/decorator/README.md) |
@@ -34,6 +35,17 @@ Run the Adapter examples after compiling:
 ```bash
 java -cp target/classes com.learnings.adapter.AdapterDemo
 ```
+
+Run the Bridge examples after compiling:
+
+```bash
+java -cp target/classes com.learnings.bridge.BridgeDemo
+```
+
+The Bridge examples demonstrate:
+
+- A `Corolla_L` abstraction that can switch between North American and Asia-Pacific implementations.
+- Weapons that delegate activation, application, and deactivation behavior to interchangeable enchantments.
 
 Run the Builder examples after compiling:
 
